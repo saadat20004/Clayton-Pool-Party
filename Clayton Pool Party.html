@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Let's Get The Party Started | Private Saltwater Pool in Clayton, CA</title>
+<meta name="description" content="Rent a private saltwater pool with hot tub, outdoor kitchen, fire pit and a white sand beach corner in Clayton, California. Up to 35 guests, from $65 per hour.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --cream:#FBF6EE;
+  --sand:#F1E3CB;
+  --sand-deep:#E2CBA4;
+  --ink:#0D3640;
+  --ink-soft:#3E6168;
+  --aqua:#2FC0CC;
+  --aqua-deep:#138C99;
+  --aqua-pale:#D6F3F4;
+  --coral:#FF6F4F;
+  --coral-deep:#E8532F;
+  --sun:#FFC24B;
+  --white:#fff;
+  /* one light source: the sun sits top left, so every shadow falls down and to the right */
+  --shadow-sm:6px 8px 18px rgba(13,54,64,.10);
+  --shadow-md:14px 18px 40px rgba(13,54,64,.16);
+  --shadow-lg:24px 32px 70px rgba(13,54,64,.22);
+  --radius:22px;
+  --ease:cubic-bezier(.22,.7,.2,1);
+  --head:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Figtree',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--body);color:var(--ink);background:var(--cream);line-height:1.6;font-size:17px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--head);line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.4vw,3.3rem);font-weight:800}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--aqua-deep);margin-bottom:.9rem}
+.eyebrow i{color:var(--coral)}
+.lead{color:var(--ink-soft);font-size:1.08rem;max-width:58ch}
+section{position:relative}
+.pad{padding:clamp(4.5rem,9vw,7.5rem) 0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;border:0;cursor:pointer;border-radius:999px;padding:.95rem 1.6rem;font-weight:700;font-size:1rem;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:6px 8px 0 rgba(13,54,64,.14)}
+.btn-coral:hover{background:var(--coral-deep);transform:translate(-2px,-3px);box-shadow:9px 12px 0 rgba(13,54,64,.16)}
+.btn-ghost{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream)}
+.btn i{transition:transform .35s var(--ease)}
+.btn:hover i.fa-arrow-right{transform:translateX(4px)}
+
+/* ===== NAV ===== */
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);width:min(1200px,94%);z-index:50;display:flex;align-items:center;justify-content:space-between;padding:.6rem .7rem .6rem 1.3rem;border-radius:999px;background:rgba(251,246,238,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(13,54,64,.08);transition:box-shadow .4s,background .4s}
+.nav.scrolled{box-shadow:var(--shadow-sm);background:rgba(251,246,238,.94)}
+.logo{display:flex;align-items:center;gap:.6rem;font-family:var(--head);font-weight:800;font-size:1.2rem}
+.logo-mark{width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 32% 30%,var(--sun) 0 30%,var(--coral) 31% 55%,var(--aqua) 56%);display:grid;place-items:center;color:#fff;font-size:.85rem;box-shadow:3px 4px 0 rgba(13,54,64,.15)}
+.nav ul{list-style:none;display:flex;gap:.3rem}
+.nav ul a{padding:.55rem 1rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:background .3s,color .3s}
+.nav ul a:hover{background:var(--aqua-pale);color:var(--aqua-deep)}
+.nav .btn{padding:.7rem 1.25rem;font-size:.95rem}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:var(--cream);cursor:pointer;font-size:1.05rem}
+
+/* ===== HERO: far (sky + hills), mid (pool photo on the deck), close (sand ridge + leaves) ===== */
+.hero{position:relative;min-height:100vh;min-height:100svh;padding-top:120px;overflow:hidden;isolation:isolate;display:flex;flex-direction:column}
+.layer{position:absolute;inset:0;pointer-events:none}
+.far{z-index:-3;background:linear-gradient(180deg,#FFE7C4 0%,#FCEBD6 38%,var(--cream) 70%)}
+.sun{position:absolute;top:2%;left:1%;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,#FFE59A 0 38%,var(--sun) 60%,rgba(255,194,75,0) 72%);filter:blur(.5px);animation:sunPulse 7s ease-in-out infinite}
+.sun::after{content:"";position:absolute;inset:-160px;border-radius:50%;background:radial-gradient(circle,rgba(255,206,110,.45),rgba(255,206,110,0) 65%)}
+@keyframes sunPulse{50%{transform:scale(1.06)}}
+.hills{position:absolute;left:0;right:0;bottom:22%;width:100%;height:auto}
+.mid-ground{z-index:-2}
+.close-front{z-index:3;top:auto;height:150px;bottom:-1px}
+.close-front svg{width:100%;height:100%;display:block}
+.leaf{position:absolute;z-index:4;color:#3D7A55;opacity:.9;filter:blur(1.2px);pointer-events:none}
+.leaf.l1{right:-30px;bottom:40px;font-size:11rem;transform:rotate(-28deg)}
+.leaf.l2{left:-40px;bottom:-30px;font-size:8rem;transform:rotate(38deg);color:#2F6646}
+
+.hero-grid{flex:1;display:grid;grid-template-columns:1.02fr 1fr;gap:3rem;align-items:center;padding-bottom:150px}
+.hero-copy{position:relative;z-index:2}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.pill{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.86rem;font-weight:600;box-shadow:var(--shadow-sm)}
+.pill i{color:var(--coral)}
+.pill .fa-star{color:var(--sun)}
+.hero h1{font-size:clamp(2.8rem,6.6vw,5.4rem);font-weight:800;margin-bottom:1.2rem}
+.hero h1 .splash{color:var(--aqua-deep);position:relative;white-space:nowrap}
+.hero h1 .splash svg{position:absolute;left:0;bottom:-.12em;width:100%;height:.3em}
+.hero h1 .splash path{stroke:var(--coral);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:400;stroke-dashoffset:400;animation:draw 1.4s .8s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero .lead{margin-bottom:1.8rem}
+
+/* quick check bar */
+.quick{background:#fff;border-radius:24px;padding:.55rem;display:grid;grid-template-columns:1.2fr 1fr 1fr auto;gap:.3rem;box-shadow:var(--shadow-md);max-width:620px}
+.qf{display:flex;flex-direction:column;padding:.5rem .9rem;border-radius:16px;transition:background .3s;min-width:0}
+.qf:hover{background:var(--cream)}
+.qf label{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);display:flex;gap:.4rem;align-items:center}
+.qf label i{color:var(--aqua-deep)}
+.qf input,.qf select{border:0;background:transparent;font-weight:600;font-size:.98rem;padding:.15rem 0;outline:none;width:100%;cursor:pointer}
+.quick .btn{border-radius:18px;padding:.9rem 1.3rem}
+.price-note{margin-top:.9rem;font-size:.92rem;color:var(--ink-soft)}
+.price-note b{color:var(--ink);font-size:1.1rem}
+
+/* stage: photo stands on a sand deck */
+.stage{position:relative;height:min(560px,62vh);min-height:420px}
+.deck{position:absolute;left:-4%;right:-6%;bottom:-6px;height:70px;border-radius:50%;background:radial-gradient(ellipse at 40% 40%,#F6EAD5,var(--sand-deep) 75%);box-shadow:inset 0 -10px 20px rgba(13,54,64,.08)}
+.cast{position:absolute;left:14%;right:-2%;bottom:18px;height:40px;border-radius:50%;background:radial-gradient(ellipse,rgba(13,54,64,.32),rgba(13,54,64,0) 70%);transform:translateX(18px);filter:blur(6px)}
+.frame{position:absolute;left:6%;right:4%;bottom:34px;top:0;border-radius:220px 220px 26px 26px;overflow:hidden;box-shadow:var(--shadow-lg);border:8px solid #fff;background:var(--aqua-pale)}
+.frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s var(--ease)}
+.frame:hover img{transform:scale(1.12)}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,214,140,.35),transparent 45%);pointer-events:none}
+.float-card{position:absolute;background:#fff;border-radius:18px;padding:.8rem 1rem;box-shadow:var(--shadow-md);display:flex;align-items:center;gap:.75rem;font-size:.9rem;z-index:2;animation:bob 6s ease-in-out infinite}
+.float-card .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--aqua-pale);color:var(--aqua-deep);font-size:1.05rem;flex:none}
+.float-card b{display:block;font-family:var(--head);font-size:1.05rem;line-height:1.1}
+.float-card small{color:var(--ink-soft)}
+.fc1{left:-6%;top:18%}
+.fc2{right:-4%;bottom:26%;animation-delay:-3s}
+.fc2 .ic{background:#FFE7DF;color:var(--coral)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+
+/* ===== AT A GLANCE: pool cross section ===== */
+.glance{background:var(--ink);color:var(--cream);overflow:hidden}
+.glance .eyebrow{color:var(--aqua)}
+.glance .lead{color:#BFD4D4}
+.glance-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:3.5rem;align-items:center}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.fact{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:1.1rem 1.2rem;transition:transform .4s var(--ease),background .4s}
+.fact:hover{transform:translate(-2px,-4px);background:rgba(47,192,204,.12)}
+.fact i{color:var(--aqua);font-size:1.2rem;margin-bottom:.5rem}
+.fact b{display:block;font-family:var(--head);font-size:1.55rem;line-height:1.1}
+.fact span{font-size:.88rem;color:#A9C2C3}
+.section-view{position:relative;border-radius:26px;background:linear-gradient(180deg,#14454F,#0B2E36);padding:2rem 1.5rem 1.4rem;box-shadow:24px 30px 60px rgba(0,0,0,.35)}
+.section-view svg{width:100%;height:auto;display:block}
+.sv-wave{animation:wave 5s ease-in-out infinite}
+@keyframes wave{50%{transform:translateX(-30px)}}
+.sv-legend{display:flex;justify-content:space-between;font-size:.82rem;color:#A9C2C3;margin-top:.8rem;gap:1rem;flex-wrap:wrap}
+.sv-legend span{display:flex;align-items:center;gap:.4rem}
+.sv-legend i{color:var(--aqua)}
+
+/* ===== GALLERY ===== */
+.gallery-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.6rem;flex-wrap:wrap}
+.mosaic{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:260px 260px;gap:1.1rem}
+.tile{position:relative;border-radius:var(--radius);overflow:hidden;cursor:zoom-in;box-shadow:var(--shadow-md);border:0;padding:0;background:var(--sand);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.tile:hover{transform:translate(-3px,-5px);box-shadow:var(--shadow-lg)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.tile:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:.8rem;bottom:.8rem;background:rgba(255,255,255,.92);border-radius:999px;padding:.4rem .85rem;font-size:.85rem;font-weight:700;display:flex;gap:.45rem;align-items:center;transform:translateY(6px);opacity:.92;transition:transform .4s var(--ease),opacity .4s}
+.tile:hover .cap{transform:none;opacity:1}
+.tile .cap i{color:var(--aqua-deep)}
+.tile.big{grid-row:span 2}
+.tile.wide{grid-column:span 2}
+.tile .zoom{position:absolute;top:.8rem;right:.8rem;width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;opacity:0;transform:scale(.7);transition:.35s var(--ease)}
+.tile:hover .zoom{opacity:1;transform:none}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(8,32,38,.93);z-index:100;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.lb.open{opacity:1;visibility:visible}
+.lb figure{width:min(1100px,88vw);text-align:center}
+.lb img{max-height:78vh;margin:auto;border-radius:16px;transform:scale(.96);transition:transform .45s var(--ease),opacity .3s}
+.lb.open img{transform:none}
+.lb figcaption{color:var(--cream);margin-top:1rem;font-weight:600}
+.lb button{position:absolute;width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:1.2rem;cursor:pointer;transition:background .3s}
+.lb button:hover{background:var(--coral)}
+.lb .x{top:22px;right:22px}
+.lb .prev{left:22px;top:50%;transform:translateY(-50%)}
+.lb .next{right:22px;top:50%;transform:translateY(-50%)}
+
+/* ===== BACKYARD PLAN ===== */
+.plan-sec{background:var(--sand)}
+.plan-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:2.5rem;align-items:start;margin-top:2.6rem}
+.plan{position:relative;background:#E9D7B6;border-radius:28px;padding:1rem;box-shadow:var(--shadow-md);display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:56px 120px 120px 104px;gap:.7rem}
+.plan::before{content:"";position:absolute;inset:0;border-radius:28px;background:radial-gradient(circle at 8% 0%,rgba(255,226,160,.55),transparent 55%);pointer-events:none}
+.zone{position:relative;border:0;border-radius:16px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;font-weight:700;font-size:.85rem;text-align:center;padding:.4rem;background:#F7EEDD;color:var(--ink);box-shadow:4px 5px 0 rgba(13,54,64,.10);transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s,color .3s}
+.zone i{font-size:1.25rem;color:var(--aqua-deep);transition:color .3s}
+.zone:hover{transform:translate(-2px,-3px);box-shadow:7px 9px 0 rgba(13,54,64,.12)}
+.zone.active{background:var(--ink);color:var(--cream)}
+.zone.active i{color:var(--sun)}
+.z-open{grid-column:1/-1;background:linear-gradient(90deg,#B9C98F,#9DB57A);color:#22452B;flex-direction:row;gap:.6rem}
+.z-open i{color:#22452B}
+.z-pool{grid-column:1/5;grid-row:2/4;background:linear-gradient(135deg,#7FDDE3,var(--aqua) 55%,var(--aqua-deep));color:#fff;border-radius:60px 24px 24px 60px;overflow:hidden;font-size:1.05rem}
+.z-pool i{color:#fff;font-size:1.6rem}
+.z-pool::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.0) 0 18px,rgba(255,255,255,.18) 18px 20px);animation:shimmer 6s linear infinite}
+@keyframes shimmer{to{background-position:120px 0}}
+.z-pool.active{background:linear-gradient(135deg,#59CCD5,var(--aqua-deep));box-shadow:0 0 0 4px var(--ink),7px 9px 0 rgba(13,54,64,.12)}
+.z-tub{grid-column:5/6;grid-row:2/3;border-radius:50%;aspect-ratio:1;align-self:center;justify-self:center;width:100%;max-width:118px;background:radial-gradient(circle,#B8EEF1,#6CD3DB)}
+.z-kitchen{grid-column:6/7;grid-row:2/3}
+.z-beach{grid-column:5/7;grid-row:3/4;background:repeating-radial-gradient(circle at 30% 40%,#FFF8EA 0 3px,#F8EBD0 3px 6px)}
+.z-fire{grid-column:1/3;grid-row:4/5}
+.z-fire i{color:var(--coral)}
+.z-lounge{grid-column:3/5;grid-row:4/5}
+.z-rest{grid-column:5/6;grid-row:4/5}
+.z-park{grid-column:6/7;grid-row:4/5}
+.zone-info{background:#fff;border-radius:26px;padding:2rem;box-shadow:var(--shadow-md);position:sticky;top:110px;min-height:330px}
+.zi-icon{width:62px;height:62px;border-radius:18px;background:var(--aqua-pale);color:var(--aqua-deep);display:grid;place-items:center;font-size:1.6rem;margin-bottom:1.1rem}
+.zone-info h3{font-size:1.8rem;margin-bottom:.6rem}
+.zone-info p{color:var(--ink-soft)}
+.zi-list{list-style:none;margin-top:1.1rem;display:grid;gap:.55rem}
+.zi-list li{display:flex;gap:.65rem;align-items:flex-start}
+.zi-list li i{color:var(--aqua-deep);margin-top:.3rem;font-size:.85rem}
+.zi-tag{display:inline-flex;gap:.45rem;align-items:center;margin-top:1.3rem;background:#FFE9E2;color:var(--coral-deep);font-weight:700;border-radius:999px;padding:.4rem .9rem;font-size:.88rem}
+.zi-body{transition:opacity .3s,transform .3s var(--ease)}
+.zi-body.swap{opacity:0;transform:translateY(8px)}
+.plan-hint{font-size:.88rem;color:var(--ink-soft);margin-top:.9rem;display:flex;gap:.5rem;align-items:center}
+
+/* ===== OCCASIONS ===== */
+.occasions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.occ{display:flex;align-items:center;gap:.7rem;background:#fff;border-radius:999px;padding:.75rem 1.3rem .75rem .75rem;font-weight:700;box-shadow:var(--shadow-sm);transition:transform .35s var(--ease),background .3s,color .3s}
+.occ span{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--aqua-pale);color:var(--aqua-deep);transition:background .3s,color .3s}
+.occ:hover{transform:translate(-2px,-3px) rotate(-1deg);background:var(--ink);color:var(--cream)}
+.occ:hover span{background:var(--sun);color:var(--ink)}
+.occ-wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.occ-photo{position:relative;height:420px}
+.occ-photo .tile{position:absolute;inset:0 0 30px 0;cursor:zoom-in}
+.occ-photo .stand{position:absolute;left:4%;right:-4%;bottom:0;height:46px;border-radius:50%;background:radial-gradient(ellipse,rgba(13,54,64,.25),transparent 70%);filter:blur(8px);transform:translateX(16px);z-index:-1}
+
+/* ===== REVIEWS ===== */
+.reviews{background:var(--cream)}
+.rev-top{display:grid;grid-template-columns:auto 1fr;gap:3rem;align-items:center;margin-bottom:3rem}
+.score{background:var(--ink);color:var(--cream);border-radius:30px;padding:2rem 2.4rem;text-align:center;box-shadow:var(--shadow-md)}
+.score b{font-family:var(--head);font-size:4.4rem;line-height:1;display:block}
+.score .stars{color:var(--sun);letter-spacing:.2em;margin:.4rem 0}
+.score small{color:#BFD4D4}
+.rev-grid{columns:3 300px;column-gap:1.2rem}
+.rev{break-inside:avoid;background:#fff;border-radius:20px;padding:1.5rem;margin-bottom:1.2rem;box-shadow:var(--shadow-sm);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.rev:hover{transform:translate(-2px,-4px);box-shadow:var(--shadow-md)}
+.rev .stars{color:var(--sun);font-size:.8rem;margin-bottom:.6rem}
+.rev p{font-size:1.02rem}
+.rev .who{display:flex;align-items:center;gap:.7rem;margin-top:1rem;font-weight:700;font-size:.92rem}
+.av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:var(--head);font-size:.95rem}
+.rev .who small{display:block;font-weight:500;color:var(--ink-soft);font-size:.8rem}
+
+/* ===== HOST ===== */
+.host{display:grid;grid-template-columns:auto 1fr auto;gap:2.2rem;align-items:center;background:linear-gradient(120deg,#fff 0%,#FFF4E4 100%);border-radius:30px;padding:2.2rem 2.4rem;box-shadow:var(--shadow-md)}
+.host-photo{width:110px;height:110px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:var(--shadow-sm);background:var(--aqua-pale)}
+.host h3{font-size:1.8rem;margin-bottom:.3rem}
+.host-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;color:var(--ink-soft);font-size:.92rem;margin-top:.6rem}
+.host-meta i{color:var(--aqua-deep);margin-right:.35rem}
+
+/* ===== BOOKING ===== */
+.book{background:linear-gradient(180deg,var(--cream),var(--aqua-pale))}
+.book-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:2rem;align-items:start;margin-top:2.5rem}
+.form-card{background:#fff;border-radius:28px;padding:2rem;box-shadow:var(--shadow-lg)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:.4rem}
+.field input,.field select,.field textarea{width:100%;border:2px solid #E7DDCC;background:var(--cream);border-radius:14px;padding:.8rem 1rem;transition:border .3s,background .3s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--aqua);background:#fff}
+.field textarea{resize:vertical;min-height:84px}
+.stepper{display:flex;align-items:center;border:2px solid #E7DDCC;border-radius:14px;background:var(--cream);overflow:hidden}
+.stepper button{width:48px;height:48px;border:0;background:transparent;cursor:pointer;font-size:.95rem;transition:background .3s,color .3s}
+.stepper button:hover{background:var(--aqua);color:#fff}
+.stepper output{flex:1;text-align:center;font-weight:700}
+.hint{font-size:.8rem;color:var(--ink-soft);margin-top:.35rem}
+.addons-title{font-weight:700;font-size:.88rem;margin:.4rem 0 .6rem}
+.addons{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin-bottom:1.2rem}
+.addon input{position:absolute;opacity:0;pointer-events:none}
+.addon label{display:flex;flex-direction:column;align-items:center;gap:.3rem;border:2px solid #E7DDCC;border-radius:16px;padding:.9rem .4rem;cursor:pointer;text-align:center;font-weight:700;font-size:.86rem;transition:.3s var(--ease)}
+.addon label i{font-size:1.2rem;color:var(--aqua-deep);transition:color .3s}
+.addon label small{color:var(--ink-soft);font-weight:600}
+.addon label:hover{border-color:var(--aqua);transform:translateY(-2px)}
+.addon input:checked+label{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.addon input:checked+label i{color:var(--sun)}
+.addon input:checked+label small{color:#BFD4D4}
+.addon input:focus-visible+label{outline:3px solid var(--coral);outline-offset:2px}
+.err{color:var(--coral-deep);font-size:.85rem;margin-top:.3rem;display:none}
+.field.bad input,.field.bad select{border-color:var(--coral)}
+.field.bad .err{display:block}
+
+.summary{background:var(--ink);color:var(--cream);border-radius:28px;padding:2rem;box-shadow:var(--shadow-lg);position:sticky;top:110px}
+.summary h3{font-size:1.5rem;margin-bottom:1.2rem;display:flex;align-items:center;gap:.6rem}
+.summary h3 i{color:var(--sun)}
+.line{display:flex;justify-content:space-between;padding:.55rem 0;border-bottom:1px dashed rgba(255,255,255,.15);font-size:.95rem;color:#CFE0E0}
+.line b{color:var(--cream)}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:1.1rem 0 1.4rem}
+.total span{font-weight:700}
+.total b{font-family:var(--head);font-size:2.4rem;color:var(--sun);transition:transform .3s var(--ease)}
+.total b.bump{transform:scale(1.08)}
+.summary .btn{width:100%}
+.good{margin-top:1.6rem;display:grid;gap:.6rem;font-size:.88rem;color:#BFD4D4;list-style:none}
+.good li{display:flex;gap:.6rem}
+.good i{color:var(--aqua);margin-top:.25rem;width:16px}
+.success{display:none;text-align:center;padding:2rem 1rem}
+.success .tick{width:84px;height:84px;border-radius:50%;background:var(--aqua);color:#fff;display:grid;place-items:center;font-size:2rem;margin:0 auto 1.2rem;animation:pop .6s var(--ease)}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.12)}100%{transform:scale(1)}}
+.success h3{font-size:1.9rem;margin-bottom:.5rem}
+.success p{color:var(--ink-soft);max-width:44ch;margin:0 auto 1.4rem}
+
+/* ===== FOOTER ===== */
+footer{background:var(--ink);color:#BFD4D4;padding:4rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.1)}
+footer .logo{color:var(--cream);margin-bottom:1rem}
+footer h4{color:var(--cream);font-family:var(--head);font-size:1.05rem;margin-bottom:1rem}
+footer ul{list-style:none;display:grid;gap:.55rem;font-size:.95rem}
+footer ul a{transition:color .3s,padding .3s}
+footer ul a:hover{color:var(--aqua);padding-left:4px}
+footer ul i{color:var(--aqua);width:18px;margin-right:.4rem}
+.copy{text-align:center;padding-top:1.5rem;font-size:.88rem}
+
+/* mobile sticky bar */
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;box-shadow:0 -8px 24px rgba(13,54,64,.12);padding:.75rem 4%;align-items:center;justify-content:space-between;gap:1rem;transform:translateY(110%);transition:transform .45s var(--ease)}
+.mbar.show{transform:none}
+.mbar b{font-family:var(--head);font-size:1.3rem}
+.mbar small{color:var(--ink-soft);display:block;font-size:.8rem}
+.mbar .btn{padding:.8rem 1.3rem}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding-bottom:120px}
+  .stage{height:440px;max-width:640px;width:100%;margin:0 auto}
+  .glance-grid,.plan-grid,.book-grid,.occ-wrap{grid-template-columns:1fr}
+  .zone-info,.summary{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .rev-top{grid-template-columns:1fr}
+  .score{justify-self:start}
+}
+@media (max-width:860px){
+  .nav ul{position:absolute;top:calc(100% + 10px);left:0;right:0;flex-direction:column;background:var(--cream);border-radius:24px;padding:.8rem;box-shadow:var(--shadow-md);opacity:0;visibility:hidden;transform:translateY(-8px);transition:.35s var(--ease)}
+  .nav ul.open{opacity:1;visibility:visible;transform:none}
+  .nav ul a{display:block;padding:.85rem 1rem}
+  .burger{display:grid;place-items:center}
+  .nav .btn{display:none}
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .tile{height:230px}
+  .tile.big{grid-row:auto;grid-column:span 2;height:300px}
+  .tile.wide{grid-column:span 2}
+  .host{grid-template-columns:auto 1fr}
+  .host .btn{grid-column:1/-1;justify-self:start}
+  .mbar{display:flex}
+  body{padding-bottom:76px}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .quick{grid-template-columns:1fr 1fr}
+  .quick .qf:first-child{grid-column:1/-1}
+  .quick .btn{grid-column:1/-1}
+  .stage{height:360px;min-height:0}
+  .fc1{left:0;top:6%}
+  .fc2{right:0;bottom:22%}
+  .facts{grid-template-columns:1fr 1fr}
+  .plan{grid-template-columns:repeat(2,1fr);grid-template-rows:auto;padding:.8rem}
+  .zone{min-height:86px}
+  .z-open,.z-pool{grid-column:1/-1;grid-row:auto}
+  .z-pool{min-height:140px;border-radius:40px 18px 18px 40px}
+  .z-tub,.z-kitchen,.z-beach,.z-fire,.z-lounge,.z-rest,.z-park{grid-column:auto;grid-row:auto}
+  .z-tub{border-radius:16px;aspect-ratio:auto;max-width:none}
+  .row{grid-template-columns:1fr}
+  .addons{grid-template-columns:1fr 1fr}
+  .form-card,.summary,.zone-info{padding:1.4rem}
+  .occ-photo{height:300px}
+  .foot-grid{grid-template-columns:1fr}
+  .host{grid-template-columns:1fr;text-align:left;padding:1.6rem}
+  .leaf.l1{font-size:7rem}
+  .lb .prev,.lb .next{top:auto;bottom:22px;transform:none}
+
+  /* hero: no stretched gap, photo clear of the foreground sand */
+  .hero{min-height:auto;padding-top:100px}
+  .hero-grid{align-content:start;gap:2.2rem;padding-bottom:70px}
+  .hills{display:none}
+  .z-park{grid-column:1/-1!important}
+  .close-front{height:60px}
+  .leaf.l1,.leaf.l2{display:none}
+  .stage{height:330px;margin-top:.4rem}
+  .frame{left:4%;right:4%;bottom:28px;border-width:6px;border-radius:160px 160px 20px 20px}
+  .deck{left:0;right:0;height:50px}
+  .float-card{padding:.55rem .75rem;gap:.55rem;font-size:.8rem;border-radius:14px}
+  .float-card .ic{width:32px;height:32px;font-size:.9rem;border-radius:10px}
+  .float-card b{font-size:.92rem}
+  .fc1{left:0;top:10%}
+  .fc2{right:0;bottom:14%}
+
+  /* occasions: tidy two column grid */
+  .occasions{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+  .occ{padding:.6rem .8rem .6rem .6rem;font-size:.92rem;gap:.55rem;text-align:left}
+  .occ span{width:34px;height:34px;flex:none}
+  .occ:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - .35rem)}
+
+  /* reviews: score as a full width banner */
+  .rev-top{gap:1.6rem;margin-bottom:2rem}
+  .score{justify-self:stretch;display:flex;align-items:center;gap:1.2rem;padding:1.3rem 1.5rem;text-align:left;border-radius:22px}
+  .score b{font-size:3.2rem}
+  .score .stars{margin:0 0 .2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+  .hero h1 .splash path{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav" aria-label="Main">
+  <a href="#top" class="logo" aria-label="Clayton Saltwater Pool home"><span class="logo-mark"><i class="fa-solid fa-water"></i></span>Clayton Pool Party</a>
+  <ul id="menu">
+    <li><a href="#pool">The Pool</a></li>
+    <li><a href="#photos">Photos</a></li>
+    <li><a href="#backyard">Backyard</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#book">Book</a></li>
+  </ul>
+  <a href="#book" class="btn btn-coral">Book now <i class="fa-solid fa-arrow-right"></i></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i class="fa-solid fa-bars"></i></button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <!-- FAR: sky, sun, hills -->
+  <div class="layer far" data-depth="0.1" aria-hidden="true">
+    <div class="sun"></div>
+    <svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none">
+      <path d="M0 170 C160 90 300 70 470 120 S760 40 930 95 1250 60 1440 120 V260 H0Z" fill="#E9C99A" opacity=".55"/>
+      <path d="M0 210 C200 150 380 150 560 185 S900 130 1080 170 1320 150 1440 175 V260 H0Z" fill="#C9B07D" opacity=".55"/>
+    </svg>
+  </div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="badge-row rv">
+        <span class="pill"><i class="fa-solid fa-star"></i> 5.0 · 66 reviews</span>
+        <span class="pill"><i class="fa-solid fa-rotate-right"></i> Highly rebooked</span>
+        <span class="pill"><i class="fa-solid fa-location-dot"></i> Clayton, CA</span>
+      </div>
+      <h1 class="rv d1">Let's get the <span class="splash">party started<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 Q 75 2 150 11 T 296 8"/></svg></span></h1>
+      <p class="lead rv d2">A private saltwater pool with a hot tub, outdoor kitchen, fire pit and a white sand beach corner, tucked against open space so it is just you and your people.</p>
+
+      <form class="quick rv d3" id="quickForm" aria-label="Quick availability check">
+        <div class="qf">
+          <label for="qDate"><i class="fa-regular fa-calendar"></i> Date</label>
+          <input type="date" id="qDate" required>
+        </div>
+        <div class="qf">
+          <label for="qHours"><i class="fa-regular fa-clock"></i> Hours</label>
+          <select id="qHours"></select>
+        </div>
+        <div class="qf">
+          <label for="qGuests"><i class="fa-solid fa-user-group"></i> Guests</label>
+          <select id="qGuests"></select>
+        </div>
+        <button class="btn btn-coral" type="submit">Book <i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+      <p class="price-note rv d3"><b>$65</b> per hour · up to 35 guests · free cancellation up to 1 day before</p>
+    </div>
+
+    <!-- MID: the pool photo standing on a sand deck -->
+    <div class="stage rv d2">
+      <div class="cast"></div>
+      <div class="deck"></div>
+      <button class="frame" data-open="0" aria-label="Open photo: the saltwater pool">
+        <img src="https://swimply.imgix.net/thumbnails/1754353239938-image.jpg?auto=format&fit=crop&w=1200&q=70" alt="Private saltwater pool in a landscaped Clayton backyard" fetchpriority="high">
+      </button>
+      <div class="float-card fc1"><span class="ic"><i class="fa-solid fa-droplet"></i></span><div><b>Saltwater</b><small>No chlorine smell</small></div></div>
+      <div class="float-card fc2"><span class="ic"><i class="fa-solid fa-hot-tub-person"></i></span><div><b>Hot tub</b><small>Right by the pool</small></div></div>
+    </div>
+  </div>
+
+  <!-- CLOSE: sand ridge and leaves in the foreground -->
+  <div class="layer close-front" aria-hidden="true">
+    <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+      <path d="M0 70 C240 20 420 110 720 60 S1200 10 1440 60 V150 H0Z" fill="#E2CBA4"/>
+      <path d="M0 100 C260 60 520 130 820 95 S1260 70 1440 100 V150 H0Z" fill="#FBF6EE"/>
+    </svg>
+  </div>
+  <i class="fa-solid fa-leaf leaf l1" aria-hidden="true"></i>
+  <i class="fa-solid fa-leaf leaf l2" aria-hidden="true"></i>
+</header>
+
+<!-- AT A GLANCE -->
+<section class="glance pad" id="pool">
+  <div class="wrap glance-grid">
+    <div>
+      <span class="eyebrow rv"><i class="fa-solid fa-ruler-combined"></i> The pool at a glance</span>
+      <h2 class="rv d1">Big enough for the whole crew.</h2>
+      <p class="lead rv d2">A 20 by 35 foot saltwater pool that starts shallow for little ones and drops to 9 feet for the cannonball crowd. Soft on skin and eyes, with plenty of floaties waiting.</p>
+      <div class="facts">
+        <div class="fact rv"><i class="fa-solid fa-up-right-and-down-left-from-center"></i><b>20 × 35 ft</b><span>Pool size</span></div>
+        <div class="fact rv d1"><i class="fa-solid fa-arrow-down-long"></i><b>3 to 9 ft</b><span>Depth range</span></div>
+        <div class="fact rv d2"><i class="fa-solid fa-users"></i><b>35 guests</b><span>Kids included in count</span></div>
+        <div class="fact rv d3"><i class="fa-solid fa-car"></i><b>8 cars</b><span>Parking on site</span></div>
+      </div>
+    </div>
+
+    <div class="section-view rv d2" aria-label="Pool cross section from 3 feet to 9 feet deep">
+      <svg viewBox="0 0 600 260" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5ED6DE"/><stop offset="1" stop-color="#0F7F8B"/></linearGradient>
+          <clipPath id="poolClip"><path d="M30 60 H570 V230 L330 230 L170 120 L30 120Z"/></clipPath>
+        </defs>
+        <!-- deck -->
+        <rect x="0" y="48" width="600" height="14" rx="4" fill="#E2CBA4"/>
+        <!-- water body -->
+        <path d="M30 60 H570 V230 L330 230 L170 120 L30 120Z" fill="url(#water)"/>
+        <g clip-path="url(#poolClip)">
+          <path class="sv-wave" d="M0 70 Q40 62 80 70 T160 70 T240 70 T320 70 T400 70 T480 70 T560 70 T640 70 T720 70 V60 H0Z" fill="#9BEAEE" opacity=".7"/>
+          <circle cx="430" cy="150" r="4" fill="#fff" opacity=".5"><animate attributeName="cy" values="200;80" dur="4s" repeatCount="indefinite"/></circle>
+          <circle cx="470" cy="190" r="3" fill="#fff" opacity=".5"><animate attributeName="cy" values="215;80" dur="5s" repeatCount="indefinite"/></circle>
+        </g>
+        <!-- pool shell -->
+        <path d="M30 60 V120 L170 120 L330 230 H570 V60" fill="none" stroke="#FBF6EE" stroke-width="4" stroke-linejoin="round"/>
+        <!-- markers -->
+        <g font-family="Figtree,sans-serif" font-weight="700" font-size="15" fill="#FBF6EE">
+          <line x1="60" y1="66" x2="60" y2="116" stroke="#FFC24B" stroke-width="2" stroke-dasharray="4 4"/>
+          <text x="70" y="100">3 ft</text>
+          <line x1="520" y1="66" x2="520" y2="226" stroke="#FFC24B" stroke-width="2" stroke-dasharray="4 4"/>
+          <text x="470" y="160">9 ft</text>
+          <text x="245" y="30" fill="#A9C2C3" font-size="13">35 ft long</text>
+          <line x1="30" y1="38" x2="570" y2="38" stroke="#A9C2C3" stroke-width="1.5"/>
+        </g>
+      </svg>
+      <div class="sv-legend">
+        <span><i class="fa-solid fa-child-reaching"></i> Shallow end for kids</span>
+        <span><i class="fa-solid fa-person-swimming"></i> Deep end for real swimming</span>
+        <span><i class="fa-solid fa-sun"></i> Great sunlight plus shade</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="pad" id="photos">
+  <div class="wrap">
+    <div class="gallery-head">
+      <div>
+        <span class="eyebrow rv"><i class="fa-solid fa-camera"></i> Photos</span>
+        <h2 class="rv d1">See where you'll be splashing.</h2>
+      </div>
+      <p class="lead rv d2">Tap any photo to view it full size. Use the arrow keys to flip through.</p>
+    </div>
+    <div class="mosaic">
+      <button class="tile big rv" data-open="1"><img loading="lazy" src="https://image.mux.com/01C02Z00awzcdk7WYgkQ5FB5QjwDqGb524ZmkBQEALDyB4/thumbnail.jpg?width=1000" alt="Backyard pool area seen from the deck"><span class="zoom"><i class="fa-solid fa-expand"></i></span><span class="cap"><i class="fa-solid fa-water"></i> The backyard</span></button>
+      <button class="tile rv d1" data-open="2"><img loading="lazy" src="https://swimply.imgix.net/thumbnails/1723508606890-image.jpg?auto=format&fit=crop&w=800&q=70" alt="Pool and lounge area"><span class="zoom"><i class="fa-solid fa-expand"></i></span><span class="cap"><i class="fa-solid fa-umbrella-beach"></i> Lounge</span></button>
+      <button class="tile rv d2" data-open="3"><img loading="lazy" src="https://swimply.imgix.net/thumbnails/1718062863513-IMG_3724.jpeg?auto=format&fit=crop&w=800&q=70" alt="Pool water and surrounding landscaping"><span class="zoom"><i class="fa-solid fa-expand"></i></span><span class="cap"><i class="fa-solid fa-droplet"></i> Saltwater pool</span></button>
+      <button class="tile wide rv d1" data-open="4"><img loading="lazy" src="https://swimply.imgix.net/thumbnails/1718062889058-IMG_3722.jpeg?auto=format&fit=crop&w=1100&q=70" alt="Wide view of the pool and backyard"><span class="zoom"><i class="fa-solid fa-expand"></i></span><span class="cap"><i class="fa-solid fa-tree"></i> Open space views</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- BACKYARD PLAN -->
+<section class="plan-sec pad" id="backyard">
+  <div class="wrap">
+    <span class="eyebrow rv"><i class="fa-solid fa-map"></i> Explore the backyard</span>
+    <h2 class="rv d1">Everything you need, all in one yard.</h2>
+    <p class="lead rv d2">Tap a spot on the map to see what is there and what it costs to add.</p>
+
+    <div class="plan-grid">
+      <div class="rv">
+        <div class="plan" role="tablist" aria-label="Backyard areas">
+          <button class="zone z-open" role="tab" data-zone="open"><i class="fa-solid fa-mountain-sun"></i> Open space behind the yard</button>
+          <button class="zone z-pool active" role="tab" aria-selected="true" data-zone="pool"><i class="fa-solid fa-person-swimming"></i> Saltwater pool</button>
+          <button class="zone z-tub" role="tab" data-zone="tub"><i class="fa-solid fa-hot-tub-person"></i> Hot tub</button>
+          <button class="zone z-kitchen" role="tab" data-zone="kitchen"><i class="fa-solid fa-fire-burner"></i> Kitchen</button>
+          <button class="zone z-beach" role="tab" data-zone="beach"><i class="fa-solid fa-umbrella-beach"></i> Sand beach</button>
+          <button class="zone z-fire" role="tab" data-zone="fire"><i class="fa-solid fa-fire"></i> Fire pit</button>
+          <button class="zone z-lounge" role="tab" data-zone="lounge"><i class="fa-solid fa-tv"></i> Bar &amp; TVs</button>
+          <button class="zone z-rest" role="tab" data-zone="rest"><i class="fa-solid fa-restroom"></i> Restroom</button>
+          <button class="zone z-park" role="tab" data-zone="park"><i class="fa-solid fa-square-parking"></i> Parking</button>
+        </div>
+        <p class="plan-hint"><i class="fa-solid fa-hand-pointer"></i> Not to scale. Exact address is shared after you book.</p>
+      </div>
+
+      <div class="zone-info rv d1" role="tabpanel" aria-live="polite">
+        <div class="zi-body" id="ziBody"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OCCASIONS -->
+<section class="pad occ-sec">
+  <div class="wrap" style="text-align:center">
+    <span class="eyebrow rv"><i class="fa-solid fa-cake-candles"></i> Made for moments</span>
+    <h2 class="rv d1">Whatever you're celebrating.</h2>
+    <p class="lead rv d2" style="margin-inline:auto">Guests have hosted birthdays, girls' days, family cookouts and shoots here. All ages are welcome.</p>
+    <div class="occasions" style="justify-content:center">
+      <span class="occ rv"><span><i class="fa-solid fa-cake-candles"></i></span>Birthdays</span>
+      <span class="occ rv d1"><span><i class="fa-solid fa-champagne-glasses"></i></span>Parties</span>
+      <span class="occ rv d2"><span><i class="fa-solid fa-people-roof"></i></span>Family gatherings</span>
+      <span class="occ rv"><span><i class="fa-solid fa-user-group"></i></span>Friend hangouts</span>
+      <span class="occ rv d1"><span><i class="fa-solid fa-camera-retro"></i></span>Photo shoots</span>
+      <span class="occ rv d2"><span><i class="fa-solid fa-video"></i></span>Video shoots</span>
+      <span class="occ rv d3"><span><i class="fa-solid fa-briefcase"></i></span>Team events</span>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews pad" id="reviews">
+  <div class="wrap">
+    <div class="rev-top">
+      <div class="score rv">
+        <b>5.0</b>
+<div>
+        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <small>from 66 guest reviews</small>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow rv"><i class="fa-solid fa-heart"></i> Guest love</span>
+        <h2 class="rv d1">People keep coming back.</h2>
+        <p class="lead rv d2">A few highlights from recent guests.</p>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev rv"><div class="stars">★★★★★</div><p>The setup for my sister's birthday was top tier.</p><div class="who"><span class="av" style="background:#FF6F4F">B</span><div>Britnea<small>Birthday party</small></div></div></article>
+      <article class="rev rv d1"><div class="stars">★★★★★</div><p>A repeat visit. Loved the giant floaty, the outdoor kitchen, the white sand beach area and the chandelier.</p><div class="who"><span class="av" style="background:#138C99">R</span><div>Renee<small>Returning guest</small></div></div></article>
+      <article class="rev rv d2"><div class="stars">★★★★★</div><p>Lovely and private, and the saltwater means no chlorine smell.</p><div class="who"><span class="av" style="background:#E8A93A">N</span><div>Niki<small>Pool day</small></div></div></article>
+      <article class="rev rv"><div class="stars">★★★★★</div><p>Friendly hosts, plenty of pool floaties and really nice surroundings for our party.</p><div class="who"><span class="av" style="background:#0D3640">M</span><div>Michelle<small>Party</small></div></div></article>
+      <article class="rev rv d1"><div class="stars">★★★★★</div><p>My family had a great day. The water was great and the backyard is beautiful.</p><div class="who"><span class="av" style="background:#3D7A55">T</span><div>Tiffany<small>Family day</small></div></div></article>
+      <article class="rev rv d2"><div class="stars">★★★★★</div><p>The pool and hot tub were fantastic. We will be back.</p><div class="who"><span class="av" style="background:#2FC0CC">C</span><div>Christian<small>Swim and soak</small></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- HOST -->
+<section class="pad" style="padding-top:0">
+  <div class="wrap">
+    <div class="host rv">
+      <img class="host-photo" loading="lazy" src="https://swimply.imgix.net/thumbnails/1721940248.jpeg?auto=format&fit=crop&w=240&h=240&q=70" alt="Kim, the host">
+      <div>
+        <span class="eyebrow" style="margin-bottom:.3rem"><i class="fa-solid fa-hand"></i> Meet your host</span>
+        <h3>Hi, I'm Kim</h3>
+        <p class="lead">We love seeing our backyard full of happy people. Tell us what you are planning and we will help you get the most out of your time here.</p>
+        <div class="host-meta">
+          <span><i class="fa-solid fa-circle-check"></i>Verified host</span>
+          <span><i class="fa-solid fa-bolt"></i>Replies within an hour</span>
+          <span><i class="fa-regular fa-calendar"></i>Hosting since June 2024</span>
+        </div>
+      </div>
+      <a href="#book" class="btn btn-ghost">Message Kim <i class="fa-regular fa-paper-plane"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="book pad" id="book">
+  <div class="wrap">
+    <span class="eyebrow rv"><i class="fa-solid fa-calendar-check"></i> Book your swim</span>
+    <h2 class="rv d1">Pick a day. We'll handle the rest.</h2>
+    <p class="lead rv d2">Send a request and Kim will confirm your time, usually within an hour. You won't be charged until it's confirmed.</p>
+
+    <div class="book-grid">
+      <form class="form-card rv" id="bookForm" novalidate>
+        <div id="formBody">
+          <div class="row">
+            <div class="field" id="fDate">
+              <label for="bDate">Date</label>
+              <input type="date" id="bDate" required>
+              <div class="err">Please choose a date from today onward.</div>
+            </div>
+            <div class="field">
+              <label for="bStart">Start time</label>
+              <select id="bStart"></select>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label id="hrsLbl">Hours</label>
+              <div class="stepper" role="group" aria-labelledby="hrsLbl">
+                <button type="button" data-step="hours" data-dir="-1" aria-label="Fewer hours"><i class="fa-solid fa-minus"></i></button>
+                <output id="hoursOut">3 hours</output>
+                <button type="button" data-step="hours" data-dir="1" aria-label="More hours"><i class="fa-solid fa-plus"></i></button>
+              </div>
+              <p class="hint" id="endHint">Ends at 1:00 PM</p>
+            </div>
+            <div class="field">
+              <label id="gLbl">Guests</label>
+              <div class="stepper" role="group" aria-labelledby="gLbl">
+                <button type="button" data-step="guests" data-dir="-1" aria-label="Fewer guests"><i class="fa-solid fa-minus"></i></button>
+                <output id="guestsOut">10 guests</output>
+                <button type="button" data-step="guests" data-dir="1" aria-label="More guests"><i class="fa-solid fa-plus"></i></button>
+              </div>
+              <p class="hint">Up to 35, kids included</p>
+            </div>
+          </div>
+
+          <p class="addons-title">Add extras (optional)</p>
+          <div class="addons">
+            <div class="addon"><input type="checkbox" id="aTub" data-price="35" data-name="Hot tub"><label for="aTub"><i class="fa-solid fa-hot-tub-person"></i>Hot tub<small>+$35</small></label></div>
+            <div class="addon"><input type="checkbox" id="aGrill" data-price="25" data-name="Grill"><label for="aGrill"><i class="fa-solid fa-fire-burner"></i>Grill<small>+$25</small></label></div>
+            <div class="addon"><input type="checkbox" id="aFire" data-price="25" data-name="Fire pit"><label for="aFire"><i class="fa-solid fa-fire"></i>Fire pit<small>+$25</small></label></div>
+            <div class="addon"><input type="checkbox" id="aTable" data-price="20" data-name="Serving table"><label for="aTable"><i class="fa-solid fa-table"></i>Table<small>+$20</small></label></div>
+          </div>
+
+          <div class="row">
+            <div class="field" id="fName">
+              <label for="bName">Your name</label>
+              <input type="text" id="bName" autocomplete="name" required>
+              <div class="err">Please add your name.</div>
+            </div>
+            <div class="field" id="fEmail">
+              <label for="bEmail">Email</label>
+              <input type="email" id="bEmail" autocomplete="email" required>
+              <div class="err">Please add a valid email.</div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="bPhone">Phone (optional)</label>
+              <input type="tel" id="bPhone" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="bType">Occasion</label>
+              <select id="bType"><option>Just swimming</option><option>Birthday</option><option>Party</option><option>Family gathering</option><option>Photo or video shoot</option><option>Team event</option></select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="bNote">Anything Kim should know? (optional)</label>
+            <textarea id="bNote" placeholder="Decorations, food plans, questions..."></textarea>
+          </div>
+        </div>
+
+        <div class="success" id="success">
+          <div class="tick"><i class="fa-solid fa-check"></i></div>
+          <h3>Request sent!</h3>
+          <p id="successText">Kim will confirm your booking shortly.</p>
+          <button type="button" class="btn btn-ghost" id="again">Make another request</button>
+        </div>
+      </form>
+
+      <aside class="summary rv d1" aria-live="polite">
+        <h3><i class="fa-solid fa-receipt"></i> Your booking</h3>
+        <div class="line"><span>Date</span><b id="sDate">Pick a date</b></div>
+        <div class="line"><span>Time</span><b id="sTime">10:00 AM to 1:00 PM</b></div>
+        <div class="line"><span>Pool, $65 × <span id="sHrs">3</span> hrs</span><b id="sPool">$195</b></div>
+        <div class="line"><span>Extras</span><b id="sAdd">None</b></div>
+        <div class="line"><span>Guests</span><b id="sGuests">10</b></div>
+        <div class="total"><span>Estimated total</span><b id="sTotal">$195</b></div>
+        <button class="btn btn-coral" type="submit" form="bookForm" id="sendBtn">Request to book <i class="fa-solid fa-arrow-right"></i></button>
+        <ul class="good">
+          <li><i class="fa-solid fa-rotate-left"></i>Free cancellation up to 1 day before</li>
+          <li><i class="fa-solid fa-wine-glass-empty"></i>No glass in the pool area</li>
+          <li><i class="fa-solid fa-dog"></i>Pets welcome, but not in the pool</li>
+          <li><i class="fa-solid fa-trash-can"></i>Please take extra trash with you</li>
+          <li><i class="fa-solid fa-video"></i>Security camera has a view of the pool</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="logo"><span class="logo-mark"><i class="fa-solid fa-water"></i></span>Clayton Pool Party</a>
+        <p>A private saltwater pool and backyard in Clayton, California, made for celebrations big and small.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="#pool">The Pool</a></li><li><a href="#photos">Photos</a></li><li><a href="#backyard">Backyard</a></li><li><a href="#reviews">Reviews</a></li></ul>
+      </div>
+      <div>
+        <h4>Plan</h4>
+        <ul><li><a href="#book">Book a time</a></li><li><a href="#book">Extras</a></li><li><a href="#book">House rules</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i>Clayton, CA</li>
+          <li><i class="fa-solid fa-key"></i>Address shared after booking</li>
+          <li><i class="fa-solid fa-bolt"></i>Replies within an hour</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="yr"></span> Clayton Pool Party. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- mobile sticky booking bar -->
+<div class="mbar" id="mbar"><div><b>$65</b> / hour<small><i class="fa-solid fa-star" style="color:var(--sun)"></i> 5.0 · 66 reviews</small></div><a href="#book" class="btn btn-coral">Book now</a></div>
+
+<!-- lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="prev" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="next" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const RATE = 65, MAX_G = 35;
+  $('#yr').textContent = new Date().getFullYear();
+
+  /* nav */
+  const nav = $('#nav'), mbar = $('#mbar'), burger = $('#burger'), menu = $('#menu');
+  const onScroll = () => {
+    nav.classList.toggle('scrolled', scrollY > 30);
+    const b = $('#book').getBoundingClientRect();
+    mbar.classList.toggle('show', scrollY > innerHeight * .7 && (b.top > innerHeight || b.bottom < 0));
+  };
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  burger.addEventListener('click', () => {
+    const o = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', o);
+    burger.innerHTML = o ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+  });
+  $$('#menu a').forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); burger.setAttribute('aria-expanded', false); burger.innerHTML = '<i class="fa-solid fa-bars"></i>'; }));
+
+  /* reveal on scroll */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+  $$('.rv').forEach(el => io.observe(el));
+
+  /* hero depth: layers drift at different speeds */
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce) {
+    const layers = $$('[data-depth]');
+    let tick = false;
+    addEventListener('scroll', () => {
+      if (tick) return; tick = true;
+      requestAnimationFrame(() => {
+        const y = Math.min(scrollY, innerHeight);
+        layers.forEach(l => l.style.transform = `translateY(${y * l.dataset.depth}px)`);
+        tick = false;
+      });
+    }, {passive:true});
+  }
+
+  /* dates */
+  const today = new Date(); today.setHours(0,0,0,0);
+  const iso = d => new Date(d.getTime() - d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+  ['#qDate','#bDate'].forEach(s => $(s).min = iso(today));
+
+  /* quick bar options */
+  const qH = $('#qHours'), qG = $('#qGuests');
+  for (let h = 1; h <= 10; h++) qH.add(new Option(`${h} hour${h>1?'s':''}`, h, false, h === 3));
+  for (let g = 1; g <= MAX_G; g++) qG.add(new Option(`${g} guest${g>1?'s':''}`, g, false, g === 10));
+
+  /* booking state */
+  const st = {hours:3, guests:10};
+  const startSel = $('#bStart');
+  const fmt = m => { let h = Math.floor(m/60)%24, mm = m%60, ap = h >= 12 ? 'PM' : 'AM'; h = h%12 || 12; return `${h}:${String(mm).padStart(2,'0')} ${ap}`; };
+  for (let m = 8*60; m <= 20*60; m += 30) startSel.add(new Option(fmt(m), m, false, m === 600));
+  const money = n => '$' + n.toLocaleString();
+
+  function update(){
+    $('#hoursOut').textContent = `${st.hours} hour${st.hours>1?'s':''}`;
+    $('#guestsOut').textContent = `${st.guests} guest${st.guests>1?'s':''}`;
+    const s = +startSel.value, e = s + st.hours*60;
+    $('#endHint').textContent = `Ends at ${fmt(e)}`;
+    $('#sTime').textContent = `${fmt(s)} to ${fmt(e)}`;
+    const d = $('#bDate').value;
+    $('#sDate').textContent = d ? new Date(d + 'T12:00').toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'}) : 'Pick a date';
+    const pool = RATE * st.hours;
+    const adds = $$('.addon input:checked');
+    const addSum = adds.reduce((t,i) => t + +i.dataset.price, 0);
+    $('#sHrs').textContent = st.hours;
+    $('#sPool').textContent = money(pool);
+    $('#sAdd').textContent = adds.length ? adds.map(i => i.dataset.name).join(', ') + ` (${money(addSum)})` : 'None';
+    $('#sGuests').textContent = st.guests;
+    const tot = $('#sTotal');
+    const next = money(pool + addSum);
+    if (tot.textContent !== next) { tot.textContent = next; tot.classList.add('bump'); setTimeout(() => tot.classList.remove('bump'), 250); }
+  }
+  $$('[data-step]').forEach(b => b.addEventListener('click', () => {
+    const k = b.dataset.step, dir = +b.dataset.dir;
+    const lim = k === 'hours' ? [1,10] : [1,MAX_G];
+    st[k] = Math.min(lim[1], Math.max(lim[0], st[k] + dir));
+    update();
+  }));
+  [startSel, $('#bDate')].forEach(el => el.addEventListener('change', update));
+  $$('.addon input').forEach(i => i.addEventListener('change', update));
+  update();
+
+  /* quick bar hands its values to the main form */
+  $('#quickForm').addEventListener('submit', e => {
+    e.preventDefault();
+    if ($('#qDate').value) $('#bDate').value = $('#qDate').value;
+    st.hours = +qH.value; st.guests = +qG.value; update();
+    $('#book').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'});
+    setTimeout(() => ($('#bDate').value ? $('#bName') : $('#bDate')).focus({preventScroll:true}), 700);
+  });
+
+  /* submit */
+  const form = $('#bookForm');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const checks = [
+      ['#fDate', () => $('#bDate').value && new Date($('#bDate').value + 'T00:00') >= today],
+      ['#fName', () => $('#bName').value.trim().length > 1],
+      ['#fEmail', () => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('#bEmail').value.trim())]
+    ];
+    let first = null;
+    checks.forEach(([f, ok]) => { const bad = !ok(); $(f).classList.toggle('bad', bad); if (bad && !first) first = $(f).querySelector('input'); });
+    if (first) { first.focus(); first.scrollIntoView({block:'center', behavior: reduce ? 'auto' : 'smooth'}); return; }
+    $('#formBody').style.display = 'none';
+    $('#success').style.display = 'block';
+    $('#successText').textContent = `Thanks ${$('#bName').value.trim().split(' ')[0]}! Your request for ${$('#sDate').textContent}, ${$('#sTime').textContent}, is with Kim. You'll get a reply at ${$('#bEmail').value.trim()}, usually within an hour.`;
+    $('#sendBtn').disabled = true; $('#sendBtn').style.opacity = .5;
+    form.scrollIntoView({block:'start', behavior: reduce ? 'auto' : 'smooth'});
+  });
+  $$('#bookForm input').forEach(i => i.addEventListener('input', () => i.closest('.field')?.classList.remove('bad')));
+  $('#again').addEventListener('click', () => {
+    form.reset(); $('#formBody').style.display = ''; $('#success').style.display = 'none';
+    $('#sendBtn').disabled = false; $('#sendBtn').style.opacity = ''; update();
+  });
+
+  /* backyard map */
+  const zones = {
+    pool:{i:'fa-person-swimming',t:'Saltwater pool',d:'The star of the yard. Gentle saltwater, plenty of floaties and room for a big group.',l:['20 by 35 feet, 3 to 9 feet deep','Pool toys and floats provided','Great sunlight with a shaded area nearby']},
+    tub:{i:'fa-hot-tub-person',t:'Hot tub',d:'Warm up between swims, right next to the pool.',l:['Steps from the pool edge','Perfect for evening bookings'],p:'+$35 per booking'},
+    kitchen:{i:'fa-fire-burner',t:'Outdoor kitchen',d:'Cook for the crowd without running inside.',l:['Grill and stove','Drink cooler','Trash bin on site'],p:'Grill +$25'},
+    beach:{i:'fa-umbrella-beach',t:'White sand beach corner',d:'A little beach right in the backyard. A guest favorite for photos.',l:['Soft white sand','Great spot for kids and pictures']},
+    fire:{i:'fa-fire',t:'Fire pit',d:'Gather round as the sun goes down over the open space.',l:['Seating around the fire','Best for late afternoon and evening'],p:'+$25 per booking'},
+    lounge:{i:'fa-tv',t:'Bar, dining & TVs',d:'Seats for eating, chatting and catching the game.',l:['Bar seating','Table for five','TVs, speakers and Wi-Fi','6 ft serving table for food'],p:'Serving table +$20'},
+    rest:{i:'fa-restroom',t:'Private restroom',d:'A dedicated restroom by the pool, just for your group.',l:['No need to enter the main house']},
+    park:{i:'fa-square-parking',t:'Parking',d:'Room for your guests to park on site.',l:['Space for up to 8 cars','Carpooling helps for big groups']},
+    open:{i:'fa-mountain-sun',t:'Open space views',d:'The yard backs onto open space, so there are no neighbors looking in.',l:['Very private and quiet neighborhood','Lush landscaping all around']}
+  };
+  const body = $('#ziBody');
+  function showZone(k){
+    const z = zones[k];
+    body.classList.add('swap');
+    setTimeout(() => {
+      body.innerHTML = `<div class="zi-icon"><i class="fa-solid ${z.i}"></i></div><h3>${z.t}</h3><p>${z.d}</p><ul class="zi-list">${z.l.map(x => `<li><i class="fa-solid fa-check"></i>${x}</li>`).join('')}</ul>${z.p ? `<span class="zi-tag"><i class="fa-solid fa-tag"></i>${z.p}</span>` : ''}`;
+      body.classList.remove('swap');
+    }, body.innerHTML ? 180 : 0);
+    $$('.zone').forEach(b => { const a = b.dataset.zone === k; b.classList.toggle('active', a); b.setAttribute('aria-selected', a); });
+  }
+  $$('.zone').forEach(b => {
+    b.addEventListener('click', () => showZone(b.dataset.zone));
+    b.addEventListener('mouseenter', () => { if (matchMedia('(hover:hover)').matches) showZone(b.dataset.zone); });
+  });
+  showZone('pool');
+
+  /* lightbox */
+  const photos = [
+    ['https://swimply.imgix.net/thumbnails/1754353239938-image.jpg?auto=format&w=1800&q=75','The saltwater pool'],
+    ['https://image.mux.com/01C02Z00awzcdk7WYgkQ5FB5QjwDqGb524ZmkBQEALDyB4/thumbnail.jpg?width=1800','The backyard'],
+    ['https://swimply.imgix.net/thumbnails/1723508606890-image.jpg?auto=format&w=1800&q=75','Lounge area'],
+    ['https://swimply.imgix.net/thumbnails/1718062863513-IMG_3724.jpeg?auto=format&w=1800&q=75','Saltwater pool'],
+    ['https://swimply.imgix.net/thumbnails/1718062889058-IMG_3722.jpeg?auto=format&w=1800&q=75','Open space views']
+  ];
+  const lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap');
+  let cur = 0, lastFocus = null;
+  const show = i => { cur = (i + photos.length) % photos.length; lbImg.style.opacity = 0; lbImg.onload = () => lbImg.style.opacity = 1; lbImg.src = photos[cur][0]; lbImg.alt = photos[cur][1]; lbCap.textContent = `${photos[cur][1]}  ·  ${cur+1} of ${photos.length}`; };
+  const open = i => { lastFocus = document.activeElement; show(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; lb.querySelector('.x').focus(); };
+  const close = () => { lb.classList.remove('open'); document.body.style.overflow = ''; lastFocus && lastFocus.focus(); };
+  $$('[data-open]').forEach(t => t.addEventListener('click', () => open(+t.dataset.open)));
+  lb.querySelector('.x').onclick = close;
+  lb.querySelector('.prev').onclick = () => show(cur - 1);
+  lb.querySelector('.next').onclick = () => show(cur + 1);
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  addEventListener('keydown', e => {
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowRight') show(cur + 1);
+    if (e.key === 'ArrowLeft') show(cur - 1);
+  });
+  let sx = 0;
+  lb.addEventListener('touchstart', e => sx = e.touches[0].clientX, {passive:true});
+  lb.addEventListener('touchend', e => { const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1)); });
+})();
+</script>
+</body>
+</html>
